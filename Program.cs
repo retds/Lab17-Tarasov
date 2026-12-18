@@ -102,13 +102,13 @@ else
 }
 
 
-// // 13. Самостоятельное задание
-// // Вариант 1. Среднее значение
+// 13. Самостоятельное задание
+// Вариант 1. Среднее значение
 
-// double CalculateAverage(int[] numbers)
-// {
-//     return (double)SumArray(numbers) / numbers.Length;
-// }
+double CalculateAverage(int[] numbers)
+{
+    return (double)SumArray(numbers) / numbers.Length;
+}
 
-// int[] values = { 1, 2 };
-// Console.WriteLine(CalculateAverage(values));
+int[] values = { 1, 2 };
+Console.WriteLine(CalculateAverage(values));
